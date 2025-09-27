@@ -15,10 +15,10 @@
   },
   "lint-staged": {
     "*.{js,jsx,tsx,ts}": [
-      "eslint --fix --no-warn-ignored"
+      "eslint --fix"
     ],
     "*.{css,scss}": [
-      "stylelint --fix --allow-empty-input"
+      "stylelint --fix"
     ]
   },
   "dependencies": {
@@ -52,7 +52,6 @@
     "prettier": "^3.6.2",
     "sass": "^1.93.2",
     "stylelint": "^16.24.0",
-    "stylelint-config-prettier": "^9.0.5",
     "stylelint-config-recess-order": "^7.3.0",
     "stylelint-config-standard": "^39.0.0",
     "stylelint-config-standard-scss": "^16.0.0",

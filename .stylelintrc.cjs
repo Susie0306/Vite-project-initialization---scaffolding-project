@@ -9,8 +9,7 @@ module.exports = {
     'stylelint-config-standard-scss',
     // 样式属性顺序规则
     'stylelint-config-recess-order',
-    // 嵌入Prettier规则
-    'stylelint-config-prettier',
+    // stylelint-prettier推荐配置
     'stylelint-prettier/recommended'
   ],
   // 配置rules
